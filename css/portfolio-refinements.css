@@ -1,0 +1,87 @@
+/* Qinghe portfolio refinement layer — warm ivory, champagne and charcoal */
+:root{--green:#B18B58;--gold:#C5A878;--mint:#EEE9E1;--muted:#81796F;--line:#E5DED4;--paper:#F7F5F0;--deep:#30302E;--ink:#343330}
+body{color:var(--ink);background:var(--paper)}
+.site-header{background:rgba(247,245,240,.94);border-bottom-color:rgba(48,48,46,.09)}
+.brand-mark i:first-child{background:#C5A878}.brand-mark i:nth-child(2){background:#30302E}.brand-mark i:nth-child(3){background:#D9D2C7}
+.main-nav>a:hover,.main-nav>a[aria-current=page],.nav-dropdown:hover>.nav-dropdown-toggle,.nav-dropdown:focus-within>.nav-dropdown-toggle{color:#9A7749}
+.eyebrow,.section-kicker,.card-index,.quote-credit,.article-meta,.search-field{color:#9A7749}
+.display-title em,.hero h1 em,.quote-inner em,.appointment-banner em,.about-story em,.contact-details em{color:#A7834C}
+.site-footer{background:#30302E;color:#E6E0D7}.brand-light .brand-mark i{background:#C5A878}.brand-light .brand-mark i:nth-child(2){background:#F7F5F0}.brand-light .brand-mark i:nth-child(3){background:#D9D2C7}
+.footer-brand p,.footer-top>div:not(:first-child){color:#D0C8BD}.footer-label{color:#C5A878}.footer-brand p span{color:#D8C3A1}.footer-bottom{color:#B7AEA2}.footer-link{color:#D8C3A1}
+.btn-dark,.main-nav .nav-cta{background:#30302E}.btn-dark:hover,.main-nav .nav-cta:hover{background:#A7834C}.filter-btn:hover,.filter-btn.is-active{background:#30302E}
+.service-list-grid{background:#E5DED4;border-color:#E5DED4}.service-list-card{background:#FBFAF7}.service-list-card:hover{background:#fff;box-shadow:0 14px 35px rgba(48,48,46,.07)}
+.article-card{padding-bottom:8px}.article-card-image{background:#E9E3D9}.article-card h2{letter-spacing:-.025em}.article-card b{color:#8D6C42}.article-card:focus-visible,.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #A7834C;outline-offset:4px}
+/* Distinct editorial layouts: feature + sidebar, single-column reading, responsive card grids */
+.journal-layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:58px;align-items:start}
+.journal-main{min-width:0}.journal-sidebar{position:sticky;top:116px;display:grid;gap:18px}
+.journal-side-card{padding:25px;background:#F0ECE5;border:1px solid #E6DED2}
+.journal-side-card h2{font-size:16px;font-weight:600;margin:0 0 14px;color:#30302E}
+.journal-side-card p,.journal-side-card li{font-size:12px;color:#746D63;line-height:1.9}
+.journal-side-card ul{margin:0;padding-left:18px}.journal-side-card a{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #DDD4C8;font-size:12px;color:#62594D}.journal-side-card a:last-child{border-bottom:0}.journal-side-card a:hover{color:#9A7749}
+.journal-side-note{font-size:10px!important;color:#8B8378!important;margin:14px 0 0}
+.article-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:42px 28px}
+.article-card-image{height:230px}.article-card h2{font-size:19px}
+.article-content{max-width:760px;margin-inline:auto}.article-content p{font-size:15px;line-height:2.15;color:#625D55}.article-content h2{margin-top:2.2em}
+.page-hero{position:relative}.page-hero:after{content:"";display:block;width:54px;height:1px;background:#C5A878;margin-top:34px}
+.section-pad{padding-block:96px}.section-heading{margin-bottom:42px}
+/* Better rhythm and visual consistency across page types */
+.hours-card,.appointment-form,.faq-section,.article-notice{border-color:#E5DED4}.soft-cta,.about-story,.appointment-section,.map-section{background:#F0ECE5}
+.form-field input:focus,.form-field select:focus,.form-field textarea:focus{border-color:#B99662;box-shadow:0 0 0 3px rgba(185,150,98,.13)}.consent-check input{accent-color:#A7834C}
+@media(max-width:900px){.journal-layout{grid-template-columns:1fr;gap:34px}.journal-sidebar{position:static;grid-template-columns:repeat(2,minmax(0,1fr))}.article-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.section-pad{padding-block:68px}.journal-sidebar{grid-template-columns:1fr}.article-grid{grid-template-columns:1fr;gap:32px}.article-card-image{height:235px}.page-hero:after{margin-top:26px}.journal-side-card{padding:21px}}
+/* Homepage art direction follows the neutral charcoal brand palette */
+.home-hero{background:#30302E}.hero-shade{background:linear-gradient(90deg,rgba(30,29,27,.82) 0%,rgba(30,29,27,.58) 48%,rgba(30,29,27,.12) 100%),linear-gradient(0deg,rgba(30,29,27,.22),transparent 55%)}
+.hero-copy,.intro-text p,.team-copy>p:not(.eyebrow):not(.demo-note){color:#E3DED5}.intro-text p:not(.lead),.team-copy>p:not(.eyebrow):not(.demo-note){color:#746D63}.hero-note{color:#E6E0D7}.light-eyebrow{color:#E6E0D7}
+
+/* Keep dynamically rendered service cards visible below the sticky header. */
+.service-list-card[id]{scroll-margin-top:12px}
+
+/* 手機選單：backdrop-filter 會讓 fixed 選單以頁首為定位基準，導致高度被壓扁 */
+@media(max-width:800px){.site-header{backdrop-filter:none}.main-nav{bottom:auto;height:calc(100vh - 74px);height:calc(100dvh - 74px);overflow-y:auto;visibility:hidden;transition:transform .3s,visibility .3s}.main-nav.is-open{visibility:visible}.main-nav>*{flex-shrink:0}}
+.nav-dropdown-menu a{white-space:nowrap}
+
+/* 中文標題：一律端正明體，不用斜體（中文沒有真斜體，瀏覽器會硬拉歪） */
+h1,h2,h3,blockquote,.display-title{font-family:"Noto Serif TC","PMingLiU",serif;font-weight:600;letter-spacing:.02em}
+em,h1 em,h2 em,h3 em,blockquote em,.display-title em{font-style:normal;font-family:inherit;font-weight:inherit}
+/* 下拉箭頭改用 CSS 繪製，避免文字符號偏高或偏移 */
+.nav-dropdown-toggle .chevron{width:6px;height:6px;font-size:0;border:solid currentColor;border-width:0 1px 1px 0;transform:translateY(-2px) rotate(45deg)}
+.nav-dropdown.is-open .chevron,.nav-dropdown:hover .chevron,.nav-dropdown:focus-within .chevron{transform:translateY(1px) rotate(225deg)}
+
+/* 首頁主視覺改用看診情境照；照片統一偏暖，降低綠色調 */
+.hero-image{background-image:url("../images/health-checkup.jpg");background-position:center}
+.hero-image,.team-photo img,.doctor-photo img,.article-card-image img,.home-article img{filter:sepia(.22) saturate(.82)}
+.service-detail{display:grid;grid-template-columns:1fr 1fr;gap:48px;background:#F0ECE5;border-top:2px solid #C5A878;padding:40px;margin-bottom:32px}
+.service-detail[hidden]{display:none}.service-detail h2{margin-top:0}.service-detail h3{font-size:16px;margin:0 0 8px}
+@media(max-width:800px){.service-detail{grid-template-columns:1fr;gap:28px;padding:26px 20px}}
+.hero h1,.page-hero h1,.appointment-banner h2{font-family:"Noto Serif TC","PMingLiU",serif;font-weight:600;letter-spacing:.02em}
+/* 細節：放大過小文字、避免孤字、收緊服務詳情下方空白 */
+.hero-copy{max-width:34em;text-wrap:pretty;font-size:15px}
+p,li{text-wrap:pretty}
+.journal-side-card p,.journal-side-card li,.journal-side-card a,.doctor-info p,.faq-item summary,.filter-btn{font-size:13px!important}
+.principle-strip small,.doctor-meta small,.journal-side-note,.privacy-note{font-size:12px!important}
+.service-detail:not([hidden])+.section-pad{padding-top:24px}
+
+/* 中文品牌名稱 */
+.brand-name{font-family:"Noto Serif TC",serif;letter-spacing:.08em;white-space:nowrap}
+.brand-name small{font-family:"Noto Sans TC",sans-serif;font-size:10px;letter-spacing:.2em}
+
+/* 桌面版主標題避免單字換行 */
+@media (min-width:900px){.home-hero h1{max-width:none}}
+
+/* 虛構診所地圖 */
+.clinic-map{margin:0;max-width:900px;margin-inline:auto}
+.clinic-map img{display:block;width:100%;height:auto}
+.site-footer .brand-name{color:#F7F5F0}
+
+/* 滑鼠移入放大：只在有滑鼠的裝置啟用；用 scale 屬性，避免蓋掉進場動畫的 transform */
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  .service-feature-card,.service-list-card,.home-article,.article-card,.doc-row figure{transition:opacity .7s,transform .7s,scale .25s,box-shadow .25s}
+  .service-feature-card:hover,.service-list-card:hover,.home-article:hover,.article-card:hover,
+  .service-feature-card:focus-within,.service-list-card:focus-within,.home-article:focus-visible,.article-card:focus-visible{scale:1.03;position:relative;z-index:2}
+  .doc-row figure:hover{scale:1.06}
+  .team-photo{overflow:hidden}
+  .team-photo img{transition:scale .5s}.team-photo:hover img{scale:1.08}
+  .info-cols a,.side a{transition:padding-left .2s,background-color .2s}
+  .info-cols a:hover{padding-left:8px}.side a:hover{padding-left:18px}.side details a:hover{padding-left:34px}
+  .schedule td{transition:background-color .2s}.schedule td:hover{background:#F3E9D8}
+}
